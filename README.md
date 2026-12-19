@@ -126,7 +126,7 @@ Download the **arXiv Dataset** from Kaggle (Cornell University) and put `arxiv-m
 | Step | Command | What it does |
 |---|---|---|
 | 1 | `python filter.py` | Keeps AI papers, reading the big file in chunks |
-| 2 | `python clean.py` | Keeps 2025 and later, cleans text, authors and categories |
+| 2 | `python clean.py` | Keeps 2023 and later, cleans text, authors and categories |
 | 3 | Neo4j Browser | Create the 3 constraints (Paper id, Author name, Category code) |
 | 4 | `python load.py` | Loads the graph in batches of 5,000 |
 | 5 | `python embed_all.py` | Embeds 50,000 papers and saves progress in pieces |
