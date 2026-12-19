@@ -4,7 +4,7 @@
 
 Paper Galaxy turns a 3.3-million-paper arXiv dataset into a graph of recent AI papers, authors, categories and topics. You can search it by *meaning*, explore the connections in Neo4j, and ask questions to a local language model that answers from the real papers and shows its sources.
 
-![Paper Galaxy app](screenshots/app.png)
+![Paper Galaxy app](screenshots/app/app.png)
 
 ---
 
@@ -58,7 +58,6 @@ arXiv dataset (3.3M papers)
 
 ![Graph schema](screenshots/graph_schema.png)
 
-![Graph in Neo4j](screenshots/graph_violet.png)
 
 ---
 
